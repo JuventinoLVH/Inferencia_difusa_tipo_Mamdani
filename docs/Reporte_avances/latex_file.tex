@@ -1,0 +1,172 @@
+\documentclass[
+	12pt,
+	spanish,
+]{./recursos/fphw}
+
+% Paqueteria
+\usepackage[spanish]{babel}
+\usepackage[utf8]{inputenc}     
+\usepackage[T1]{fontenc}        
+\usepackage{hhline}
+\usepackage{booktabs} 
+\usepackage{mathpazo}          
+\usepackage{caption}           
+\usepackage{graphicx} 
+\usepackage{multicol}          
+\usepackage{enumerate}          
+\usepackage{enumitem}
+\usepackage{listingsutf8}
+\usepackage{amsmath}
+\usepackage{subcaption}
+\usepackage[table]{xcolor}
+\usepackage{tikz}
+\usepackage{arydshln}
+\graphicspath{ {./recursos/fotos} }
+\newcommand{\textbfit}[1]{\textit{\textbf{#1}}}
+\newcommand{\figura}[1]{\textbf{figura \ref{fig:#1}}}
+
+\lstset{inputencoding=utf8/latin1}
+\definecolor{backcolour}{rgb}{0.97,0.97,0.97}
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{gray},
+    keywordstyle=\color{magenta},
+    stringstyle=\color{purple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    frame=single
+}
+\lstset{style=mystyle}
+\newcolumntype{w}{>{\columncolor{white!20!}}c}
+\newcolumntype{g}{>{\columncolor{gray!20!}}c}
+
+\begin{document}
+
+% Portada
+\title{Sistema de inferencia difusa tipo Mamdani}
+\author{Luis Juventino Velásquez Hidalgo} 
+\begin{titlepage} 
+    \center 
+    \newcommand{\HRule}{\rule{\linewidth}{0.5mm}} 
+
+    \textsc{\LARGE Centro de Investigación en Computación \\ Instituto Politécnico Nacional }\\[1.5cm]
+    \textsc{\Large Maestría en Ciencias en Ingeniería de Cómputo}\\[0.5cm]
+    \textsc{\large Control difuso}\\[0.5cm]
+
+    \HRule\\[0.4cm]
+    \huge\bfseries Sistema de inferencia difusa \\ tipo Mamdani  \\[0.4cm]
+    \HRule\\[1.5cm]
+
+    \vfill\vfill
+    \includegraphics[width=0.4\textwidth]{CIC.jpg}
+     
+    \vfill\vfill\vfill 
+    \large\today 
+    \vfill 
+\end{titlepage}
+
+
+% ---------------- Introducción ------------------
+\section*{Introducción}
+    
+    En esté documento se presenta como diseñar un sistema de inferencia difusa desde el punto de vista teórico y se
+    realizara una practica de implementación en Python. 
+
+    Un sistema de inferencia difusa es un marco para procesar datos mediante lógica difusa. A diferencia de la
+    lógica clásica que opera con valores binarios (verdadero o falso), la lógica difusa permite manejar variables (
+    normalmente llamados miembros ) con grados de verdad, lo que da más flexibilidad a la hora de 
+    modelar situaciones del mundo real.
+
+    Para implementar un sistema difuso es necesario diseñar las etapas de Difusificación, Base de reglas y el
+    desdifusicador. Existen varios métodos para diseñar dichas etapas, entre los más conocidos se encuentran el
+    método de Mamdani, que sera usado en esté documento.
+    
+    El objetivo de este documento es explicar funcionamiento de un sistema de inferencia difusa tipo Mamdani y una
+    implementación en Python.
+
+
+    % Cual es el tema
+    % Porque es importante
+    % Cual es el problema 
+    % Cuales son los objetivos
+    % Antecedentes
+
+% ------------ Métodos y materiales --------------
+\section{Metodos y materiales}
+
+    Como experimento a realizar se creará un programa en Python que permita implementar sistemas de inferencia tipo
+    Mamdani. En el cual se podrá crear un sistema con un número arbitrario de conjuntos difusos. De igual manera, 
+    cada conjunto difuso podrá tener un número arbitrario de miembros. Al final se podrá evaluar el sistema con
+    valores de entrada y obtener un solo valor de salida.
+    
+    Durante el diseño e implementación del sistema de inferencia difusa se utilizó el lenguaje de programación
+    Python 3.13.11 sobre un sistema operativo Linux. Para virtualizar el entorno de desarrollo se utilizó el modulo
+    venv de Python. La única paquetería necesaria es matplotlib junto a sus dependencias.
+
+
+
+%¿Qué materiales usaste?
+%¿Cómo obtuviste los datos?
+%¿Qué procedimiento seguiste?
+
+%Qué incluir:
+%Tipo de estudio (experimental, descriptivo, documental, etc.)
+%Materiales, instrumentos o herramientas
+%Procedimiento paso a paso
+
+\begin{center}
+    \includegraphics[ width=1\textwidth ]{}
+    \captionof{figure}{}
+\end{center}
+
+
+% ----------------- Desarrollo -------------------
+\section{Desarrollo}
+\[ F(z) = y[n-1] + (a+b)x[n] - a x[n-1] \]
+
+Marco teórico (conceptos importantes)
+
+Explicación detallada del tema
+
+Análisis de la información
+
+Comparación con otros estudios (si aplica)
+
+Lo puedo sacar del boletin
+
+% ----------------- Resultados -------------------
+\section{Resultados}
+
+
+¿Qué datos salieron?
+
+¿Qué se observó?
+
+Qué incluir:
+
+Datos obtenidos
+
+Tablas o gráficas (si las hay)
+
+Resultados claros y objetivos
+
+
+% ----------------- Conclusión -------------------
+\section{Conclusión}
+Se cumplió el objetivo?
+
+¿Qué se aprendió?
+
+¿Qué implicaciones tiene el estudio?
+
+Qué incluir:
+
+Conclusiones principales
+
+Relación con el objetivo
+
+Posibles recomendaciones
+
+
+\end{document}
